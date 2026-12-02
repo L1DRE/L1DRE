@@ -1,0 +1,44 @@
+name: profile-assets
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # каждый день
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/stats.mjs, .github/workflows/profile.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: stats card
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ffffff&color_dots=#161a21,#3a3f49,#6b707b,#a9aeb8,#ffffff
+            dist/snake-light.svg?color_snake=#0a0c11&color_dots=#ebedf0,#c6c9cf,#8e939c,#565b64,#0a0c11
+
+      - name: commit
+        run: |
+          mkdir -p assets && cp dist/snake-*.svg assets/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/snake-*.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile stats"
+          git push

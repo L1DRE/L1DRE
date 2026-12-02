@@ -4,20 +4,52 @@
   <img src="media/header-dark.png" width="100%" alt="L1DRE">
 </picture>
 
-# Привет, я L1DRE
+<p align="center">
+  <img src="assets/typing.svg" width="100%" alt="L1DRE — lead programmer @ FIRST Tech Challenge">
+</p>
 
-Главный программист команды FIRST Tech Challenge. Пишу код робота: автономка, траектории, управление системами.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=L1DRE&label=views&color=30343c&style=flat-square" alt="просмотры профиля">
+  <a href="https://github.com/L1DRE?tab=followers"><img src="https://img.shields.io/github/followers/L1DRE?label=followers&style=flat-square&color=30343c&logo=github" alt="подписчики"></a>
+  <a href="https://www.ozge.tech"><img src="https://img.shields.io/badge/FTC-%2334350_OZGE-30343c?style=flat-square" alt="FTC #34350 OZGE"></a>
+  <img src="https://img.shields.io/badge/season-BIOBUZZ_2026--27-30343c?style=flat-square" alt="сезон BIOBUZZ 2026-27">
+</p>
 
-Сейчас делаю робота на сезон BIOBUZZ 2026-27 — Java, Pedro Pathing, автоприцел башни. Код команды лежит в приватном репозитории.
+<img src="assets/divider-about.svg" width="100%" alt="01 — обо мне">
 
-![Java](https://img.shields.io/badge/Java-555?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-555?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-555?style=flat-square&logo=python&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-555?style=flat-square&logo=androidstudio&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-555?style=flat-square&logo=gradle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-555?style=flat-square&logo=git&logoColor=white)
+<img src="assets/about.svg" width="100%" alt="Главный программист команды FTC. Сезон BIOBUZZ 2026-27: автономка, траектории, автоприцел башни. Java, Pedro Pathing, Android SDK.">
 
-Ещё интересуюсь алгоритмами, симуляцией движения, машинным обучением, кибербезопасностью и геймдевом. Помогаю младшим ребятам в команде разбираться в сложном.
+<img src="assets/divider-stack.svg" width="100%" alt="02 — стек">
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,swift,cs,html&theme=dark" alt="Java, C++, Python, Swift, C#, HTML"><br>
+  <img src="https://skillicons.dev/icons?i=androidstudio,gradle,git,github,idea,vscode&theme=dark" alt="Android Studio, Gradle, Git, GitHub, IntelliJ IDEA, VS Code">
+</p>
+
+<img src="assets/divider-projects.svg" width="100%" alt="03 — проекты">
+
+<p align="center">
+  <a href="https://github.com/L1DRE/FTC-integrate-PedroPathing-Visualizer"><img src="assets/proj-pedro.svg" width="49%" alt="PedroPathing-Visualizer"></a>
+  <a href="https://github.com/L1DRE/Phantomgram-iOS"><img src="assets/proj-phantomgram.svg" width="49%" alt="Phantomgram-iOS"></a>
+  <a href="https://github.com/L1DRE/ToriGramTdesktop"><img src="assets/proj-torigram.svg" width="49%" alt="ToriGramTdesktop"></a>
+  <a href="https://github.com/L1DRE/ozge-site"><img src="assets/proj-ozge.svg" width="49%" alt="ozge-site"></a>
+</p>
+
+<img src="assets/divider-stats.svg" width="100%" alt="04 — статистика">
+
+<img src="assets/stats.svg" width="100%" alt="GitHub статистика">
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=L1DRE&hide_border=true&background=0a0c11&ring=e6e6e6&fire=ffffff&currStreakLabel=ffffff&sideLabels=b7bcc6&currStreakNum=ffffff&sideNums=ffffff&dates=6b707b&stroke=262a33&locale=ru" width="100%" alt="GitHub streak">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
+  <img src="assets/snake-dark.svg" width="100%" alt="змейка, поедающая график вкладов">
+</picture>
+
+<br>
 
 > Мы — то, что делаем. Не бойся нарушать правила, если хочешь изменить мир.
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace" role="img" aria-label="обо мне">
+<title>обо мне</title>
+<style>text{white-space:pre}.run{animation:run 5s linear infinite}@keyframes run{from{transform:translateX(0)}to{transform:translateX(560px)}}</style>
+<rect x="0" y="12" width="32" height="32" rx="6" fill="#30343c"/>
+<text x="16" y="33" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">01</text>
+<text x="46" y="27" font-size="17" font-weight="700" fill="#9aa0aa" letter-spacing="1">обо мне</text>
+<text x="46" y="44" font-size="11" fill="#6b707b" letter-spacing="1">// whoami</text>
+<line x1="280" y1="28" x2="840" y2="28" stroke="#6b707b" stroke-opacity=".45" stroke-dasharray="2 6"/>
+<rect class="run" x="280" y="26" width="40" height="4" rx="2" fill="#9aa0aa"/>
+</svg>

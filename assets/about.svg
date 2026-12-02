@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono',Menlo,monospace" role="img" aria-label="whoami — L1DRE">
+<title>whoami — L1DRE</title>
+<style>
+text{white-space:pre}
+.k{fill:#6b707b}.v{fill:#e6e6e6}.p{fill:#5b606b}.w{fill:#ffffff;font-weight:700}
+.row{opacity:0;animation:in .4s ease-out forwards}
+.r1{animation-delay:.2s}.r2{animation-delay:.45s}.r3{animation-delay:.7s}.r4{animation-delay:.95s}.r5{animation-delay:1.2s}.r6{animation-delay:1.45s}.r7{animation-delay:1.8s}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.bar{animation:grow 2.2s ease-out forwards;transform:scaleX(0);transform-origin:0 0}
+@keyframes grow{to{transform:scaleX(1)}}
+</style>
+<rect x="1" y="1" width="838" height="298" rx="10" fill="#0a0c11" stroke="#262a33"/>
+<circle cx="24" cy="22" r="4.5" fill="none" stroke="#5b606b"/>
+<circle cx="40" cy="22" r="4.5" fill="none" stroke="#5b606b"/>
+<circle cx="56" cy="22" r="4.5" fill="#e8e8e8"/>
+<text x="420" y="26" font-size="11" class="p" text-anchor="middle" letter-spacing="2">~/whoami.sh</text>
+<line x1="1" y1="40" x2="839" y2="40" stroke="#1c1f26"/>
+
+<text x="28" y="72" font-size="15"><tspan class="p">$ </tspan><tspan class="v">./whoami.sh --verbose</tspan></text>
+
+<g font-size="15">
+  <text class="row r1" x="28" y="106"><tspan class="k">role      </tspan><tspan class="w">главный программист</tspan><tspan class="v"> команды FTC</tspan></text>
+  <text class="row r2" x="28" y="132"><tspan class="k">season    </tspan><tspan class="v">BIOBUZZ 2026-27</tspan></text>
+  <text class="row r3" x="28" y="158"><tspan class="k">building  </tspan><tspan class="v">автономка, траектории, автоприцел башни</tspan></text>
+  <text class="row r4" x="28" y="184"><tspan class="k">stack     </tspan><tspan class="v">Java · Pedro Pathing · Android SDK · Gradle</tspan></text>
+  <text class="row r5" x="28" y="210"><tspan class="k">curious   </tspan><tspan class="v">алгоритмы · симуляция · ML · кибербез · геймдев</tspan></text>
+  <text class="row r6" x="28" y="236"><tspan class="k">also      </tspan><tspan class="v">помогаю младшим в команде разбираться в сложном</tspan></text>
+</g>
+
+<g class="row r7">
+  <text x="28" y="274" font-size="15"><tspan class="p">$ </tspan></text>
+  <rect class="cur" x="48" y="261" width="9" height="17" fill="#e6e6e6"/>
+</g>
+
+<!-- java meter -->
+<g font-size="11" class="row r7">
+  <text x="640" y="266" class="k">java</text>
+  <rect x="680" y="258" width="132" height="8" rx="4" fill="#1c1f26"/>
+  <rect class="bar" x="680" y="258" width="122" height="8" rx="4" fill="#e6e6e6"/>
+  <text x="812" y="284" class="p" text-anchor="end">уровень: критический</text>
+</g>
+</svg>

@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths: [scripts/stats.mjs, .github/workflows/profile.yml]
 
+concurrency: profile-assets
+
 permissions:
   contents: write
 
@@ -41,4 +43,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats.svg assets/snake-*.svg
           git diff --cached --quiet || git commit -m "chore: refresh profile stats"
-          git push
+          git pull --rebase -q && git push

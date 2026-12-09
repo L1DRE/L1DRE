@@ -17,7 +17,7 @@
 
 <img src="assets/divider-about.svg" width="100%" alt="01 — обо мне">
 
-<img src="assets/about.svg" width="100%" alt="Главный программист команды FTC. Сезон BIOBUZZ 2026-27: автономка, траектории, автоприцел башни. Java, Pedro Pathing, Android SDK.">
+<img src="assets/about.svg" width="100%" alt="profile.toml: lead programmer FTC #34350 OZGE, BIOBUZZ 2026-27. Autonomous, pathing, turret auto-aim. Java, Pedro Pathing, Android SDK, Gradle.">
 
 <img src="assets/divider-stack.svg" width="100%" alt="02 — стек">
 

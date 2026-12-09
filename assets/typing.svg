@@ -2,14 +2,11 @@
 <title>L1DRE — lead programmer, FIRST Tech Challenge</title>
 <style>
 text{white-space:pre}
-.l{opacity:0;animation:show 16s linear infinite}
-.l2{animation-delay:4s}.l3{animation-delay:8s}.l4{animation-delay:12s}
-@keyframes show{0%{opacity:1}24.5%{opacity:1}25%{opacity:0}100%{opacity:0}}
-.cov{animation:type 16s infinite}
-.c2{animation-delay:4s}.c3{animation-delay:8s}.c4{animation-delay:12s}
-.s38{animation-timing-function:steps(38)}.s45{animation-timing-function:steps(45)}
-.s41{animation-timing-function:steps(41)}.s18{animation-timing-function:steps(18)}
-@keyframes type{0%{transform:translateX(0)}11%{transform:translateX(var(--w))}100%{transform:translateX(var(--w))}}
+.l{opacity:0;animation:show 12s linear infinite}.l1{opacity:1}
+.l2,.c2{animation-delay:4s}.l3,.c3{animation-delay:8s}
+@keyframes show{0%{opacity:1}33.0%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+.cov{transform:translateX(var(--w));animation:type 12s infinite}
+@keyframes type{0%{transform:translateX(0)}15.0%{transform:translateX(var(--w))}100%{transform:translateX(var(--w))}}
 .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{0%{opacity:1}50%{opacity:0}}
 .scan{animation:scan 6s linear infinite}
@@ -32,25 +29,17 @@ text{white-space:pre}
   <text x="24" y="84" font-size="22" font-weight="700" fill="#ffffff">L1DRE</text>
   <text x="108" y="84" font-size="22" fill="#5b606b">❯</text>
 
-  <!-- line 1 -->
-  <g class="l">
-    <text x="136" y="84" font-size="20" fill="#e6e6e6" lengthAdjust="spacing" textLength="456">lead programmer @ FIRST Tech Challenge</text>
-    <g class="cov s38" style="--w:456px"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
+  <g class="l l1">
+    <text x="136" y="84" font-size="20" fill="#e6e6e6">lead programmer @ FIRST Tech Challenge</text>
+    <g class="cov c1" style="--w:456px;animation-timing-function:steps(38)"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
   </g>
-  <!-- line 2 -->
   <g class="l l2">
-    <text x="136" y="84" font-size="20" fill="#e6e6e6" lengthAdjust="spacing" textLength="540">сезон BIOBUZZ 2026-27 // Java + Pedro Pathing</text>
-    <g class="cov c2 s45" style="--w:540px"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
+    <text x="136" y="84" font-size="20" fill="#e6e6e6">сезон BIOBUZZ 2026-27, Java + Pedro Pathing</text>
+    <g class="cov c2" style="--w:516px;animation-timing-function:steps(43)"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
   </g>
-  <!-- line 3 -->
   <g class="l l3">
-    <text x="136" y="84" font-size="20" fill="#e6e6e6" lengthAdjust="spacing" textLength="492">автономка · траектории · автоприцел башни</text>
-    <g class="cov c3 s41" style="--w:492px"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
-  </g>
-  <!-- line 4 -->
-  <g class="l l4">
-    <text x="136" y="84" font-size="20" fill="#e6e6e6" lengthAdjust="spacing" textLength="216">меня Java заводит.</text>
-    <g class="cov c4 s18" style="--w:216px"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
+    <text x="136" y="84" font-size="20" fill="#e6e6e6">сейчас пилю автоприцел башни</text>
+    <g class="cov c3" style="--w:336px;animation-timing-function:steps(28)"><rect x="136" y="60" width="700" height="34" fill="#0a0c11"/><rect class="cur" x="136" y="66" width="11" height="24" fill="#e6e6e6"/></g>
   </g>
 </g>
 </svg>
